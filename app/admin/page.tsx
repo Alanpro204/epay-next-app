@@ -1,4 +1,4 @@
-import { getPayments } from "../actions/get-payment-list";
+import { getPayments } from "../actions/payment-actions";
 
 async function page() {
   const payments = await getPayments();

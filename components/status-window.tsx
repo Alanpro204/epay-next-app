@@ -1,6 +1,6 @@
 "use client";
 
-import { getPaymentStatus } from "@/app/actions/get-payment";
+import { getPaymentStatus } from "@/app/actions/payment-actions";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 
@@ -18,7 +18,6 @@ function StatusWindow() {
     if (id) fetchPaymentStatus();
   }, [id]);
 
-  console.log(cancel == "");
   if ((!id && cancel != "") || !visible) return null;
   return (
     <div className="fixed top-0 bottom-0 left-0 right-0 bg-black/30 z-10 flex items-center">

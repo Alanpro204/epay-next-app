@@ -1,6 +1,6 @@
 "use client";
 
-import { createPaymentLink } from "@/app/actions/create-payment-link";
+import { createPaymentLink } from "@/app/actions/payment-actions";
 import { useForm } from "react-hook-form";
 
 type FormType = {
@@ -23,7 +23,6 @@ function BuyForm({
   } = useForm<FormType>();
   const onSubmit = async (data: FormType) => {
     const payment = await createPaymentLink(product.id, data.phoneNumber);
-    // console.log(payment);
     window.location = payment.url;
   };
   return (

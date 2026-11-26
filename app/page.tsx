@@ -1,6 +1,6 @@
 import ProductList from "@/components/product-list";
 import StatusWindow from "@/components/status-window";
-import { getProducts } from "./actions/get-products";
+import { getProducts } from "./actions/payment-actions";
 
 export default async function Home() {
   const products = await getProducts();
